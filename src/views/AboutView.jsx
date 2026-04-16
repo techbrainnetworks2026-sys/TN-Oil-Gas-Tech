@@ -3,17 +3,17 @@ import React from 'react';
 const AboutView = ({ onNavigate }) => {
   const values = [
     {
-      icon: '🎯',
+      icon: 'fa-solid fa-eye',
       title: 'Vision',
       description: 'We aspire to be a global leader in technology innovation, setting new benchmarks for excellence. Our goal is to create a future where technology elevates the quality of life, fosters sustainability, and drives growth and collaboration on a global scale, shaping a smarter, more connected world.'
     },
     {
-      icon: '🚀',
+      icon: 'fa-solid fa-rocket',
       title: 'Mission',
       description: 'We are dedicated to empowering businesses and individuals globally with cutting-edge technology solutions that drive innovation, efficiency, and sustainability. Our commitment is to deliver reliable, scalable, and secure products across diverse industries, enabling our clients to excel in a rapidly evolving digital landscape.'
     },
     {
-      icon: '💡',
+      icon: 'fa-solid fa-lightbulb',
       title: 'Passion',
       description: 'Our passion for research and development fuels our relentless pursuit of elegant solutions to complex challenges. Every product and service reflects our commitment to innovation and excellence. We push the boundaries of what\'s possible to inspire the future of technology and build a world where possibilities are limitless.'
     }
@@ -113,7 +113,9 @@ const AboutView = ({ onNavigate }) => {
                   }}
                 >
                   <div className="card-body p-5">
-                    <div className="mb-3" style={{ fontSize: '3rem' }}>{value.icon}</div>
+                    <div className="mb-4 text-teal" style={{ fontSize: '2.5rem' }}>
+                      <i className={value.icon}></i>
+                    </div>
                     <h4 className="card-title text-teal fw-black mb-3 text-uppercase tracking-widest" style={{ fontSize: '1.25rem' }}>
                       {value.title}
                     </h4>

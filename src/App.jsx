@@ -5,6 +5,7 @@ import HomeView from './views/HomeView';
 import AboutView from './views/AboutView';
 import CareersView from './views/CareersView';
 import ContactView from './views/ContactView';
+import ServicesView from './views/ServicesView';
 import ProductDetailView from './views/ProductDetailView';
 import './App.css';
 
@@ -16,8 +17,8 @@ function App() {
   const handleNavigate = (viewId) => {
     setSelectedProduct(null);
     
-    // If it's a separate view (about, careers, contact, products, etc.), set it
-    if (['about', 'about-us', 'careers', 'contact', 'contact-us'].includes(viewId)) {
+    // If it's a separate view (about, careers, services, contact, etc.), set it
+    if (['about', 'about-us', 'careers', 'services', 'contact', 'contact-us'].includes(viewId)) {
       const viewMap = {
         'about-us': 'about',
         'contact-us': 'contact'
@@ -65,6 +66,8 @@ function App() {
           <AboutView onNavigate={handleNavigate} />
         ) : activeView === 'careers' ? (
           <CareersView onNavigate={handleNavigate} />
+        ) : activeView === 'services' ? (
+          <ServicesView onNavigate={handleNavigate} />
         ) : activeView === 'contact' ? (
           <ContactView onNavigate={handleNavigate} />
         ) : (

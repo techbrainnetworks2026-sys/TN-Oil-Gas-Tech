@@ -54,7 +54,7 @@ const ContactView = ({ onNavigate }) => {
       city: 'Thanjavur',
       address: '6/12 Papa Vaikal Street, Ayyampettai Post',
       details: 'Papanasam Taluk, Thanjavur 614201, Tamil Nadu, India',
-      icon: '🇮🇳',
+      icon: 'fa-solid fa-location-dot',
       color: '#FF8C00'
     },
     {
@@ -62,7 +62,7 @@ const ContactView = ({ onNavigate }) => {
       city: 'London',
       address: '71-75 Shelton Street, Covent Garden',
       details: 'London, WC2H 9JQ, United Kingdom',
-      icon: '🇬🇧',
+      icon: 'fa-solid fa-location-dot',
       color: '#06B6D4'
     }
   ];
@@ -148,7 +148,9 @@ const ContactView = ({ onNavigate }) => {
                   }}
                 >
                   <div className="card-body p-5">
-                    <div className="mb-4" style={{ fontSize: '3rem' }}>{office.icon}</div>
+                    <div className="mb-4 text-teal" style={{ fontSize: '2.5rem' }}>
+                      <i className={office.icon} style={{ color: office.color }}></i>
+                    </div>
                     <h4 className="card-title text-white fw-black mb-2" style={{ fontSize: '1.5rem' }}>
                       {office.country}
                     </h4>

@@ -149,18 +149,28 @@ const HomeView = ({ onProductSelect, onNavigate }) => {
                   <h2 className="display-4 text-white fw-black">THE PRODUCT REPOSITORY</h2>
                   <p className="text-secondary tracking-widest uppercase small mt-4">Click Learn More to view full details, benefits, goals, scope, and 50-year predictions</p>
                </div>
-               <div className="row g-4 overflow-auto py-5" style={{ maxHeight: '900px' }}>
+               <div className="row g-4 overflow-auto py-5" style={{ maxHeight: '1000px' }}>
                   {PRODUCTS.map((prod) => (
                      <div key={prod.id} className="col-md-6 col-lg-4">
-                        <div className="card-corporate p-4 h-100 cursor-pointer" onClick={() => onProductSelect(prod)}>
-                           <div className="d-flex justify-content-between align-items-start mb-4">
-                              <span className="text-5xl opacity-50 group-hover:opacity-100 transition-opacity filter drop-shadow-lg">{prod.image}</span>
-                              <span className="badge border border-teal text-teal tracking-tighter" style={{ fontSize: '9px' }}>SYS.REF_{prod.id.slice(0, 3).toUpperCase()}</span>
+                        <div className="card-corporate h-100 cursor-pointer group position-relative overflow-hidden" onClick={() => onProductSelect(prod)}>
+                           <div className="position-relative overflow-hidden" style={{ aspectRatio: '16/9' }}>
+                              <img 
+                                 src={prod.image} 
+                                 alt={prod.name} 
+                                 className="w-100 h-100 object-fit-cover transition-all duration-700 group-hover:scale-110"
+                                 style={{ filter: 'brightness(0.7) contrast(1.1)' }}
+                              />
+                              <div className="position-absolute top-0 start-0 w-100 h-100 bg-gradient-to-t from-slate-900 to-transparent opacity-60"></div>
+                              <div className="position-absolute top-3 end-3">
+                                 <span className="badge border border-teal text-teal tracking-tighter bg-black/50 backdrop-blur-sm" style={{ fontSize: '9px' }}>SYS.REF_{prod.id.slice(0, 3).toUpperCase()}</span>
+                              </div>
                            </div>
-                           <h4 className="h5 text-white mb-4 fw-black tracking-tighter leading-snug">{prod.name}</h4>
-                           <div className="mt-auto d-flex align-items-center gap-3 text-teal fw-black tracking-widest" style={{ fontSize: '10px' }}>
-                              <span>LEARN MORE</span>
-                              <i className="fa-solid fa-arrow-right"></i>
+                           <div className="p-4 d-flex flex-column h-100">
+                              <h4 className="h6 text-white mb-4 fw-black tracking-tighter leading-snug text-uppercase">{prod.name}</h4>
+                              <div className="mt-auto d-flex align-items-center gap-3 text-teal fw-black tracking-widest" style={{ fontSize: '10px' }}>
+                                 <span>INITIATE ANALYSIS</span>
+                                 <i className="fa-solid fa-arrow-right group-hover:translate-x-2 transition-transform"></i>
+                              </div>
                            </div>
                         </div>
                      </div>

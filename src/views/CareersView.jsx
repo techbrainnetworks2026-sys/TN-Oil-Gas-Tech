@@ -8,7 +8,7 @@ const CareersView = ({ onNavigate }) => {
       id: 1,
       title: 'Android Developer',
       category: 'software',
-      icon: '📱',
+      icon: 'fa-brands fa-android',
       skills: ['Java', 'Kotlin'],
       type: 'Full-time',
       level: 'Mid-Level'
@@ -17,7 +17,7 @@ const CareersView = ({ onNavigate }) => {
       id: 2,
       title: 'iOS Developer',
       category: 'software',
-      icon: '🍎',
+      icon: 'fa-brands fa-apple',
       skills: ['Swift'],
       type: 'Full-time',
       level: 'Mid-Level'
@@ -26,7 +26,7 @@ const CareersView = ({ onNavigate }) => {
       id: 3,
       title: 'MERN-stack Developer',
       category: 'software',
-      icon: '⚛️',
+      icon: 'fa-brands fa-react',
       skills: ['ReactJs', 'NodeJs', 'MongoDB', 'ExpressJs'],
       type: 'Full-time',
       level: 'Senior'
@@ -35,7 +35,7 @@ const CareersView = ({ onNavigate }) => {
       id: 4,
       title: 'MEAN-stack Developer',
       category: 'software',
-      icon: '⚙️',
+      icon: 'fa-brands fa-angular',
       skills: ['AngularJs', 'NodeJs', 'MongoDB', 'ExpressJs'],
       type: 'Full-time',
       level: 'Senior'
@@ -44,7 +44,7 @@ const CareersView = ({ onNavigate }) => {
       id: 5,
       title: 'FARM-stack Developer',
       category: 'software',
-      icon: '🌾',
+      icon: 'fa-solid fa-seedling',
       skills: ['FastAPI', 'ReactJs', 'MongoDB'],
       type: 'Full-time',
       level: 'Senior'
@@ -53,7 +53,7 @@ const CareersView = ({ onNavigate }) => {
       id: 6,
       title: 'Machine Learning Engineer',
       category: 'software',
-      icon: '🧠',
+      icon: 'fa-solid fa-brain',
       skills: ['Python', 'Keras', 'Opencv', 'Scikit', 'Tensorflow'],
       type: 'Full-time',
       level: 'Senior'
@@ -62,7 +62,7 @@ const CareersView = ({ onNavigate }) => {
       id: 7,
       title: 'Software Tester',
       category: 'software',
-      icon: '🧪',
+      icon: 'fa-solid fa-vial',
       skills: ['Automation Testing', 'Manual Testing'],
       type: 'Full-time',
       level: 'Entry-Level'
@@ -71,7 +71,7 @@ const CareersView = ({ onNavigate }) => {
       id: 8,
       title: 'CAD/CAM Designer',
       category: 'hardware',
-      icon: '🖥️',
+      icon: 'fa-solid fa-desktop',
       skills: ['Solidworks'],
       type: 'Full-time',
       level: 'Mid-Level'
@@ -80,7 +80,7 @@ const CareersView = ({ onNavigate }) => {
       id: 9,
       title: 'FPGA Engineer',
       category: 'hardware',
-      icon: '⚡',
+      icon: 'fa-solid fa-bolt',
       skills: ['VHDL', 'Modelsim', 'Xilinx Vivado'],
       type: 'Full-time',
       level: 'Senior'
@@ -89,7 +89,7 @@ const CareersView = ({ onNavigate }) => {
       id: 10,
       title: 'VLSI Design Engineer',
       category: 'hardware',
-      icon: '🔌',
+      icon: 'fa-solid fa-plug',
       skills: ['RTL Design', 'Verilog', 'Synthesis'],
       type: 'Full-time',
       level: 'Senior'
@@ -98,7 +98,7 @@ const CareersView = ({ onNavigate }) => {
       id: 11,
       title: 'Verification Engineer',
       category: 'hardware',
-      icon: '✓',
+      icon: 'fa-solid fa-check-double',
       skills: ['SystemVerilog', 'UVM', 'Functional Coverage'],
       type: 'Full-time',
       level: 'Mid-Level'
@@ -107,7 +107,7 @@ const CareersView = ({ onNavigate }) => {
       id: 12,
       title: 'DFT (Design for Test) Engineer',
       category: 'hardware',
-      icon: '🧬',
+      icon: 'fa-solid fa-microchip',
       skills: ['DFT Methodologies', 'ATPG', 'JTAG'],
       type: 'Full-time',
       level: 'Mid-Level'
@@ -116,7 +116,7 @@ const CareersView = ({ onNavigate }) => {
       id: 13,
       title: 'Physical Design Engineer',
       category: 'hardware',
-      icon: '🎯',
+      icon: 'fa-solid fa-draw-polygon',
       skills: ['RTL-to-GDSII', 'Place and Route', 'Timing Closure'],
       type: 'Full-time',
       level: 'Senior'
@@ -125,7 +125,7 @@ const CareersView = ({ onNavigate }) => {
       id: 14,
       title: 'Hardware Design & Testing',
       category: 'hardware',
-      icon: '🛠️',
+      icon: 'fa-solid fa-tools',
       skills: ['C', 'Embedded C', 'RTOS', 'Kicad'],
       type: 'Full-time',
       level: 'Mid-Level'
@@ -134,7 +134,7 @@ const CareersView = ({ onNavigate }) => {
       id: 15,
       title: 'Robotics Engineer',
       category: 'hardware',
-      icon: '🤖',
+      icon: 'fa-solid fa-robot',
       skills: ['C++', 'Python', 'ROS'],
       type: 'Full-time',
       level: 'Senior'
@@ -143,7 +143,7 @@ const CareersView = ({ onNavigate }) => {
       id: 16,
       title: 'UX/UI Designer',
       category: 'design',
-      icon: '🎨',
+      icon: 'fa-solid fa-palette',
       skills: ['Framer', 'Figma', 'Adobe XD', 'Sketch'],
       type: 'Full-time',
       level: 'Mid-Level'
@@ -159,32 +159,32 @@ const CareersView = ({ onNavigate }) => {
 
   const benefits = [
     {
-      icon: '💰',
+      icon: 'fa-solid fa-money-bill-wave',
       title: 'Competitive Salary',
       description: 'Industry-leading compensation packages'
     },
     {
-      icon: '🏥',
+      icon: 'fa-solid fa-hand-holding-medical',
       title: 'Health Benefits',
       description: 'Comprehensive health & wellness coverage'
     },
     {
-      icon: '📚',
+      icon: 'fa-solid fa-graduation-cap',
       title: 'Learning & Development',
       description: 'Continuous training and skill development'
     },
     {
-      icon: '🌍',
+      icon: 'fa-solid fa-globe',
       title: 'Global Opportunities',
       description: 'Work with teams across 30+ countries'
     },
     {
-      icon: '⏰',
+      icon: 'fa-solid fa-clock',
       title: 'Flexible Work',
       description: 'Remote and flexible working arrangements'
     },
     {
-      icon: '🎯',
+      icon: 'fa-solid fa-bullseye',
       title: 'Career Growth',
       description: 'Clear paths for advancement and promotion'
     }
@@ -276,7 +276,9 @@ const CareersView = ({ onNavigate }) => {
                   }}
                 >
                   <div className="card-body p-4">
-                    <div className="mb-3" style={{ fontSize: '2.5rem' }}>{benefit.icon}</div>
+                    <div className="mb-3 text-teal" style={{ fontSize: '2.5rem' }}>
+                      <i className={benefit.icon}></i>
+                    </div>
                     <h4 className="card-title text-white fw-bold mb-2" style={{ fontSize: '1.1rem' }}>
                       {benefit.title}
                     </h4>
@@ -360,7 +362,9 @@ const CareersView = ({ onNavigate }) => {
                   <div className="card-body p-4">
                     <div className="d-flex align-items-start justify-content-between mb-3">
                       <div>
-                        <div style={{ fontSize: '2rem' }}>{position.icon}</div>
+                        <div className="text-teal" style={{ fontSize: '1.75rem' }}>
+                          <i className={position.icon}></i>
+                        </div>
                       </div>
                       <div>
                         <span className="badge" style={{

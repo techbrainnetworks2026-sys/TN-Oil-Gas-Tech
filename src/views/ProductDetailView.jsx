@@ -10,7 +10,7 @@ const ProductDetailView = ({ product, onBack }) => {
 
   return (
     <div className="bg-corporate-navy pt-10 min-h-screen animate-up">
-      <div className="container py-5 mt-5">
+      <div className="container py-5 mt-5 position-relative">
         {/* Navigation Breadcrumb & Back Button */}
         <div className="d-flex align-items-center justify-content-between mb-5 pb-4 border-bottom border-white/5">
             <nav aria-label="breadcrumb">
@@ -47,9 +47,17 @@ const ProductDetailView = ({ product, onBack }) => {
         <div className="row g-5">
           {/* Profile Header */}
           <div className="col-lg-12 mb-5">
-            <div className="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-5 p-5 bg-slate-800 rounded-1 shadow-2xl border-start border-teal border-5 relative overflow-hidden">
-                <div className="position-absolute top-0 end-0 p-3 opacity-10 font-monospace display-1 select-none pointer-events-none">
-                    {product.id.toUpperCase()}
+            <div className="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-5 p-5 bg-slate-800 rounded-1 shadow-2xl border-start border-teal border-5 position-relative overflow-hidden">
+                <div 
+                  className="position-absolute top-50 start-50 translate-middle opacity-5 font-monospace display-1 select-none pointer-events-none text-nowrap w-100 text-center"
+                  style={{ 
+                    fontSize: 'min(15vw, 180px)', 
+                    letterSpacing: '0.15em', 
+                    zIndex: 0,
+                    transform: 'translate(-50%, -50%) rotate(-2deg)'
+                  }}
+                >
+                    {product.id.split('-').join(' - ').toUpperCase()}
                 </div>
                 <div className="flex-grow-1 position-relative z-1">
                     <span className="text-teal fw-black tracking-[5px] d-block mb-3" style={{ fontSize: '13px' }}>
@@ -60,8 +68,13 @@ const ProductDetailView = ({ product, onBack }) => {
                         {product.introduction}
                     </p>
                 </div>
-                <div className="display-1 text-teal opacity-20 d-none d-xl-block" style={{ fontSize: '180px' }}>
-                    {product.image}
+                <div className="display-1 d-none d-xl-block position-relative z-1 rounded-1 overflow-hidden shadow-2xl" style={{ width: '280px', height: '180px' }}>
+                    <img 
+                      src={product.image} 
+                      alt={product.name} 
+                      className="w-100 h-100 object-fit-cover transition-all duration-700 hover:scale-110"
+                      style={{ filter: 'brightness(0.9) contrast(1.1)' }}
+                    />
                 </div>
             </div>
           </div>
